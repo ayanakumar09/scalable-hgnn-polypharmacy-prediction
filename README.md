@@ -136,7 +136,7 @@ on `os.path.exists`, so sections whose data is missing report that and skip rath
 
 ## Credits
 
-Course project. Original analysis notebook by Yashaswini Sharma.
+Course project.
 
 ChEMBL, SIDER, HODDI and UniProt are the property of their respective maintainers and carry their
 own licences.
