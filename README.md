@@ -134,9 +134,16 @@ data/
 Each source is downloaded from its own site; ChEMBL's SQLite release is several GB. Cells guard
 on `os.path.exists`, so sections whose data is missing report that and skip rather than crash.
 
-## Credits
+## Team
 
-Course project.
+A course project by:
 
-ChEMBL, SIDER, HODDI and UniProt are the property of their respective maintainers and carry their
-own licences.
+- Ayana Kumar
+- Yashaswini Sharma
+- Sneha Negi
+- Kriti Mathur
+
+## Data licensing
+
+ChEMBL, SIDER, HODDI and UniProt remain the property of their respective maintainers and are
+subject to their own licence terms. No data from them is redistributed in this repository.
