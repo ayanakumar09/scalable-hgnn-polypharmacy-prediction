@@ -1,0 +1,26 @@
+# Data (never commit the raw databases or dumps)
+data/
+network_data/
+*.db
+*.sqlite
+*.tsv
+*.csv.gz
+
+# Model artefacts and generated outputs
+*.pt
+*.pth
+outputs/
+*.graphml
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
